@@ -14,9 +14,12 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    
 }
 
 body {
+    
+    user-select: none;
     background-color: #1e1d24;
     color: #ffffff;
     font-family: "JetBrains Mono", monospace;
@@ -29,20 +32,20 @@ body {
 }
 
 /* Header */
-.profile-header {
+#profile-header {
     text-align: center;
     margin-top: 40px;
     margin-bottom: 50px;
 }
 
-.title {
+#title {
     font-size: 24px;
     letter-spacing: 2px;
     color: #fff9ed;
     margin-bottom: 10px;
 }
 
-.name {
+#name {
     font-size: 38px;
     border: 1px solid #33323c;
     padding: 10px 25px;
@@ -51,16 +54,16 @@ body {
     display: inline-block;
 }
 
-.name_hover {
+#name_hover {
     transition: transform 0.3 ease;
 }
 
-.dev {
+#dev {
     opacity: 0;
     visibility: hidden;
     margin-top: 15px;
     font-size: 20px;
-    color: #dacebb;
+    color: #fc7070cb;
     transform: translateY(-8px) scale(0.98);
     pointer-events: none;
 
@@ -70,7 +73,7 @@ body {
         visibility 0.4s linear;
 }
 
-.name_hover:hover + .dev{
+#name_hover:hover + #dev{
     opacity: 1;
     visibility: visible;
     transform: translateY(0) scale(1.1);
@@ -83,17 +86,22 @@ main {
 }
 
 /* Sobre Mim */
-.about-container {
+#about-container {
     text-align: center;
     margin-bottom: 60px;
 }
 
-.about-me {
+#about-me {
     font-size: 32px;
     margin-bottom: 20px;
+    transition: color 0.6s ease, transform 0.3s ease;
 }
 
-.about-me-text {
+#about-me:hover {
+    color: rgb(255, 190, 201);
+}
+
+#about-me-text {
     font-size: 18px;
     line-height: 1.6;
     color: #cccccc;
@@ -102,22 +110,22 @@ main {
     transition: transform 0.3s ease;
 }
 
-.about-me-text:hover {
+#about-me-text:hover {
     transform: scale(1.03);
 }
 
 /* Redes Sociais e Currículo */
-.all_media {
+#all_media {
     text-align: center;
     margin-bottom: 60px;
 }
 
-.my_media {
+#my_media {
     font-size: 32px;
     margin-bottom: 30px;
 }
 
-.ul {
+#ul {
     list-style: none;
     display: flex;
     flex-direction: column;
@@ -126,7 +134,7 @@ main {
 }
 
 
-.ul li a {
+#ul li a {
     display: flex;
     align-items: center;
     gap: 12px;
@@ -136,40 +144,40 @@ main {
     transition: transform 0.2s ease, color 0.2s ease;
 }
 
-.ul li a img {
+#ul li a img {
     width: 32px;
     height: 32px;
     filter: invert(1);
 }
 
 
-.git_hub a:hover {
+#git_hub a:hover {
     color: #a66eff;
     transform: scale(1.08);
 }
 
-.linkedin a:hover {
+#linkedin a:hover {
     color: #3882f0;
     transform: scale(1.08);
 }
 
-.curr a:hover {
+#curr a:hover {
     color: #f07c56;
     transform: scale(1.08);
 }
 
 /* Projetos */
-.projects {
+#projects {
     text-align: center;
     margin-bottom: 60px;
 }
 
-.project_title {
+#project_title {
     font-size: 32px;
     margin-bottom: 30px;
 }
 
-.project_list {
+#project_list {
     list-style: none;
     display: flex;
     flex-direction: column;
@@ -177,7 +185,7 @@ main {
     gap: 18px;
 }
 
-.project_list li a {
+#project_list li a {
     font-size: 22px;
     color: #ffffff;
     text-decoration: none;
@@ -185,123 +193,45 @@ main {
     display: inline-block;
 }
 
-.project_list li a:hover {
+#project_list li a:hover {
     color: #deffad;
     transform: scale(1.05);
 }
 
 
 /* Stack */
-.my_stack {
+#my_stack {
     text-align: center;
     margin-bottom: 40px;
 }
 
-.stack_title {
+#stack_title {
     font-size: 32px;
     margin-bottom: 20px;
     color: #f07c56;
 }
 
-.python_logo {
+#python_logo {
     width: 60px;
     height: 60px;
     transition: transform 0.3s;
 }
 
-.python_logo:hover {
+#python_logo:hover {
     transform: scale(1.03);
 }
 
-.logos {
+#logos {
     width: 70px;
     height: 70px;
     transition: transform 0.8s;
     margin: 20px 8px;
 }
 
-.logos:hover {
-    transform: scale(1.5);
+#logos:hover {
+    transform: scale(1.2);
 }
 
-.my_skills {
-    margin: 140px 300px 0; 
-    max-width: 350px; 
-}
-
-.skills_title {
-    font-size: 30px;
-    margin: 0 0 8px 55px;
-    color: #a66eff;
-}
-
-
-.card {
-    background-color: #161620; 
-    border: 1px solid #333;
-    border-radius: 8px;
-    padding: 15px;
-    cursor: pointer;
-}
-
-.soft_skills_list {
-    list-style: none;
-    padding: 0;
-    margin: 0 0 15px 0;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-}
-
-.skills-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-}
-
-
-.skill-tag {
-    display: inline-block;
-    padding: 6px 12px;
-    border-radius: 20px;
-    font-size: 13px;
-}
-
-.skill-tag.passive {
-  background-color: #f0f2f5;
-  color: #4a5568;
-  border: 1px solid #e2e8f0;
-  transition: transform 0.3s ease
-}
-
-.skill-tag.passive:hover {
-    transform: scale(1.044);
-}
-
-.skill-tag.soft {
-  background-color: #77c9f5;
-  color: #00060c;
-  border: 1px solid #71cbff;
-  transition: transform 0.3s ease;
-  cursor: default;
-}
-
-.skill-tag.soft:hover {
-    transform: scale(1.044);
-}
-
-.card-skills.hidden {
-  max-height: 0;
-  opacity: 0;
-  overflow: hidden;
-  transition: all 0.3s ease-out;
-}
-
-.card-skills.show {
-  max-height: 500px; 
-  opacity: 1;
-  margin-top: 15px;
-  padding-top: 15px;
-  border-top: 1px solid #333;
-  transition: all 0.3s ease-in;
+.js {
+    border-radius: 14px;
 }
